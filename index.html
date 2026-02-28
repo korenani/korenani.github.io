@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>korenani</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      text-align: center;
+      padding: 2rem;
+      max-width: 600px;
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      border: 2px solid #30363d;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      margin-bottom: 0.5rem;
+    }
+
+    .handle {
+      color: #8b949e;
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .bio {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #c9d1d9;
+      margin-bottom: 0.5rem;
+    }
+
+    .bio-en {
+      font-size: 0.9rem;
+      color: #8b949e;
+      font-style: italic;
+      margin-bottom: 2.5rem;
+    }
+
+    .links {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .links a {
+      color: #58a6ff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 0.4rem 1rem;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .links a:hover {
+      border-color: #58a6ff;
+      color: #79c0ff;
+    }
+
+    footer {
+      margin-top: 4rem;
+      color: #484f58;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img class="avatar" src="https://github.com/korenani.png" alt="korenani" />
+    <h1>これなに</h1>
+    <p class="handle">@korenani</p>
+    <p class="bio">好奇心と行動力で動く。コードで問題を解く。</p>
+    <p class="bio-en">Curious by nature, building by choice.</p>
+    <div class="links">
+      <a href="https://github.com/korenani" target="_blank">GitHub</a>
+    </div>
+    <footer>start before you're ready</footer>
+  </div>
+</body>
+</html>
